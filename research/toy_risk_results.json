@@ -1,0 +1,256 @@
+{
+  "assumptions": {
+    "p_win": 0.45,
+    "gross_winner": 1.5,
+    "gross_loser": -1,
+    "trades_per_month": 40,
+    "fixed_monthly_jpy": 3000,
+    "warning": "Synthetic conditional illustration, not estimated returns or real strategy results"
+  },
+  "scenarios": [
+    {
+      "gross_cost_fraction": 0.05,
+      "all_in_account_risk_fraction": 0.0025,
+      "win_net_R": 1.380952380952381,
+      "expectancy_net_R": 0.0714285714285714,
+      "breakeven_win_rate": 0.42000000000000004,
+      "expected_monthly_return_before_fixed": 0.007167785943992477,
+      "accounts": {
+        "100000": {
+          "expected_pnl_before_fixed_jpy": 716.7785943992477,
+          "expected_pnl_after_fixed_jpy": -2283.2214056007524,
+          "expected_return_after_fixed": -0.022832214056007525,
+          "probability_loss_after_fixed": 0.8668582558564815
+        },
+        "500000": {
+          "expected_pnl_before_fixed_jpy": 3583.892971996239,
+          "expected_pnl_after_fixed_jpy": 583.8929719962389,
+          "expected_return_after_fixed": 0.0011677859439924777,
+          "probability_loss_after_fixed": 0.43906196818900955
+        },
+        "1000000": {
+          "expected_pnl_before_fixed_jpy": 7167.785943992478,
+          "expected_pnl_after_fixed_jpy": 4167.785943992478,
+          "expected_return_after_fixed": 0.004167785943992478,
+          "probability_loss_after_fixed": 0.43906196818900955
+        }
+      }
+    },
+    {
+      "gross_cost_fraction": 0.05,
+      "all_in_account_risk_fraction": 0.005,
+      "win_net_R": 1.380952380952381,
+      "expectancy_net_R": 0.0714285714285714,
+      "breakeven_win_rate": 0.42000000000000004,
+      "expected_monthly_return_before_fixed": 0.014385655645201778,
+      "accounts": {
+        "100000": {
+          "expected_pnl_before_fixed_jpy": 1438.5655645201778,
+          "expected_pnl_after_fixed_jpy": -1561.4344354798222,
+          "expected_return_after_fixed": -0.015614344354798223,
+          "probability_loss_after_fixed": 0.6844141901548147
+        },
+        "500000": {
+          "expected_pnl_before_fixed_jpy": 7192.827822600889,
+          "expected_pnl_after_fixed_jpy": 4192.827822600889,
+          "expected_return_after_fixed": 0.008385655645201778,
+          "probability_loss_after_fixed": 0.43906196818900955
+        },
+        "1000000": {
+          "expected_pnl_before_fixed_jpy": 14385.655645201778,
+          "expected_pnl_after_fixed_jpy": 11385.655645201778,
+          "expected_return_after_fixed": 0.011385655645201777,
+          "probability_loss_after_fixed": 0.43906196818900955
+        }
+      }
+    },
+    {
+      "gross_cost_fraction": 0.1,
+      "all_in_account_risk_fraction": 0.0025,
+      "win_net_R": 1.2727272727272725,
+      "expectancy_net_R": 0.022727272727272596,
+      "breakeven_win_rate": 0.44000000000000006,
+      "expected_monthly_return_before_fixed": 0.0022752471644438277,
+      "accounts": {
+        "100000": {
+          "expected_pnl_before_fixed_jpy": 227.52471644438276,
+          "expected_pnl_after_fixed_jpy": -2772.4752835556174,
+          "expected_return_after_fixed": -0.027724752835556175,
+          "probability_loss_after_fixed": 0.9233182942862064
+        },
+        "500000": {
+          "expected_pnl_before_fixed_jpy": 1137.623582221914,
+          "expected_pnl_after_fixed_jpy": -1862.376417778086,
+          "expected_return_after_fixed": -0.003724752835556172,
+          "probability_loss_after_fixed": 0.5650536497390176
+        },
+        "1000000": {
+          "expected_pnl_before_fixed_jpy": 2275.247164443828,
+          "expected_pnl_after_fixed_jpy": -724.7528355561722,
+          "expected_return_after_fixed": -0.0007247528355561722,
+          "probability_loss_after_fixed": 0.5650536497390176
+        }
+      }
+    },
+    {
+      "gross_cost_fraction": 0.1,
+      "all_in_account_risk_fraction": 0.005,
+      "win_net_R": 1.2727272727272725,
+      "expectancy_net_R": 0.022727272727272596,
+      "breakeven_win_rate": 0.44000000000000006,
+      "expected_monthly_return_before_fixed": 0.004555541372779581,
+      "accounts": {
+        "100000": {
+          "expected_pnl_before_fixed_jpy": 455.55413727795815,
+          "expected_pnl_after_fixed_jpy": -2544.445862722042,
+          "expected_return_after_fixed": -0.02544445862722042,
+          "probability_loss_after_fixed": 0.7869557453302041
+        },
+        "500000": {
+          "expected_pnl_before_fixed_jpy": 2277.7706863897906,
+          "expected_pnl_after_fixed_jpy": -722.2293136102094,
+          "expected_return_after_fixed": -0.0014444586272204186,
+          "probability_loss_after_fixed": 0.5650536497390176
+        },
+        "1000000": {
+          "expected_pnl_before_fixed_jpy": 4555.541372779581,
+          "expected_pnl_after_fixed_jpy": 1555.5413727795813,
+          "expected_return_after_fixed": 0.0015555413727795812,
+          "probability_loss_after_fixed": 0.43906196818900955
+        }
+      }
+    },
+    {
+      "gross_cost_fraction": 0.15,
+      "all_in_account_risk_fraction": 0.0025,
+      "win_net_R": 1.173913043478261,
+      "expectancy_net_R": -0.021739130434782594,
+      "breakeven_win_rate": 0.45999999999999996,
+      "expected_monthly_return_before_fixed": -0.0021716107534450746,
+      "accounts": {
+        "100000": {
+          "expected_pnl_before_fixed_jpy": -217.16107534450745,
+          "expected_pnl_after_fixed_jpy": -3217.1610753445075,
+          "expected_return_after_fixed": -0.032171610753445073,
+          "probability_loss_after_fixed": 0.9594705718578089
+        },
+        "500000": {
+          "expected_pnl_before_fixed_jpy": -1085.8053767225374,
+          "expected_pnl_after_fixed_jpy": -4085.8053767225374,
+          "expected_return_after_fixed": -0.008171610753445075,
+          "probability_loss_after_fixed": 0.6844141901548147
+        },
+        "1000000": {
+          "expected_pnl_before_fixed_jpy": -2171.610753445075,
+          "expected_pnl_after_fixed_jpy": -5171.610753445075,
+          "expected_return_after_fixed": -0.005171610753445075,
+          "probability_loss_after_fixed": 0.5650536497390176
+        }
+      }
+    },
+    {
+      "gross_cost_fraction": 0.15,
+      "all_in_account_risk_fraction": 0.005,
+      "win_net_R": 1.173913043478261,
+      "expectancy_net_R": -0.021739130434782594,
+      "breakeven_win_rate": 0.45999999999999996,
+      "expected_monthly_return_before_fixed": -0.00433862326127088,
+      "accounts": {
+        "100000": {
+          "expected_pnl_before_fixed_jpy": -433.86232612708795,
+          "expected_pnl_after_fixed_jpy": -3433.8623261270877,
+          "expected_return_after_fixed": -0.03433862326127088,
+          "probability_loss_after_fixed": 0.8668582558564815
+        },
+        "500000": {
+          "expected_pnl_before_fixed_jpy": -2169.31163063544,
+          "expected_pnl_after_fixed_jpy": -5169.31163063544,
+          "expected_return_after_fixed": -0.010338623261270882,
+          "probability_loss_after_fixed": 0.6844141901548147
+        },
+        "1000000": {
+          "expected_pnl_before_fixed_jpy": -4338.62326127088,
+          "expected_pnl_after_fixed_jpy": -7338.62326127088,
+          "expected_return_after_fixed": -0.00733862326127088,
+          "probability_loss_after_fixed": 0.5650536497390176
+        }
+      }
+    }
+  ],
+  "wilson_95pct": {
+    "100": [
+      0.3561453797951198,
+      0.5475539700255787
+    ],
+    "200": [
+      0.3826406840224836,
+      0.5192438486152432
+    ],
+    "500": [
+      0.4069396517813318,
+      0.4938227822648235
+    ],
+    "1000": [
+      0.4194153840742968,
+      0.4809672917742588
+    ]
+  },
+  "consecutive_loss_drawdown": {
+    "0.0025": {
+      "5": 0.012437656054784862,
+      "10": 0.024720616821432673,
+      "20": 0.04883012474683324
+    },
+    "0.005": {
+      "5": 0.02475124687812502,
+      "10": 0.048889869534228136,
+      "20": 0.09538951972538245
+    }
+  },
+  "monte_carlo": {
+    "paths": 50000,
+    "seed": 20261211,
+    "trades": 480,
+    "p": 0.45,
+    "win_net_R": 1.2727272727272725,
+    "loss_net_R": -1,
+    "scope": "net modeled trade costs; before fixed costs and taxes; IID; no kill switch",
+    "by_risk_fraction": {
+      "0.0025": {
+        "mean_return": 0.027611455133575897,
+        "return_p05_p50_p95": [
+          -0.07400169358603581,
+          0.02567945411839223,
+          0.13609100072187608
+        ],
+        "probability_ending_loss": 0.3419,
+        "max_drawdown_p50_p95": [
+          0.057858932678780284,
+          0.11136325786918658
+        ],
+        "probability_max_drawdown_at_least_5pct": 0.64492,
+        "probability_max_drawdown_at_least_10pct": 0.08788
+      },
+      "0.005": {
+        "mean_return": 0.05598620371626971,
+        "return_p05_p50_p95": [
+          -0.1457479238813365,
+          0.04799553539876911,
+          0.28567980449741404
+        ],
+        "probability_ending_loss": 0.3419,
+        "max_drawdown_p50_p95": [
+          0.11337624215460812,
+          0.21226831704286292
+        ],
+        "probability_max_drawdown_at_least_5pct": 0.99258,
+        "probability_max_drawdown_at_least_10pct": 0.62708
+      }
+    },
+    "maximum_loss_streak_p50_p95": [
+      9.0,
+      13.0
+    ],
+    "probability_at_least_10_loss_streak": 0.41792
+  }
+}

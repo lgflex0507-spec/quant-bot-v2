@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "description": "Invented USDJPY/JPY metadata, not a broker quote or profitable strategy result. Offline policy only.",
+  "mode": "simulation",
+  "now": "2026-12-11T09:00:00+09:00",
+  "flags": {
+    "authenticated": true,
+    "reconciled": true,
+    "news_clear": true,
+    "data_valid": true
+  },
+  "account": {
+    "scope": "synthetic-account",
+    "currency": "JPY",
+    "timestamp": "2026-12-11T09:00:00+09:00",
+    "equity": "500000",
+    "used_margin": "0",
+    "free_margin": "500000",
+    "remaining_open_risk": "0",
+    "remaining_pending_risk": "0",
+    "open_positions": 0,
+    "pending_entries": 0,
+    "entries_today": 0,
+    "consecutive_losses": 0,
+    "adjusted_daily_equity": "500000",
+    "adjusted_weekly_equity": "500000",
+    "adjusted_highwater_equity": "500000"
+  },
+  "quote": {
+    "symbol": "USDJPY",
+    "timestamp": "2026-12-11T09:00:00+09:00",
+    "bid": "150.000",
+    "ask": "150.010"
+  },
+  "instrument": {
+    "symbol": "USDJPY",
+    "tick_size": "0.001",
+    "minimum_stop_distance": "0.005",
+    "volume_min": "0.01",
+    "volume_max": "100",
+    "volume_step": "0.01"
+  },
+  "signal": {
+    "timestamp": "2026-12-11T09:00:00+09:00",
+    "signal_id": "synthetic-signal-001",
+    "symbol": "USDJPY",
+    "side": "BUY",
+    "entry": "150.010",
+    "stop_loss": "149.810",
+    "take_profit": "150.310"
+  },
+  "estimate": {
+    "timestamp": "2026-12-11T09:00:00+09:00",
+    "symbol": "USDJPY",
+    "side": "BUY",
+    "entry": "150.010",
+    "stop_loss": "149.810",
+    "currency": "JPY",
+    "loss_per_lot_to_stop": "20000",
+    "commission_per_lot": "500",
+    "slippage_reserve_per_lot": "500",
+    "margin_per_lot": "600000"
+  },
+  "seen_signal_ids": []
+}

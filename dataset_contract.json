@@ -1,0 +1,25 @@
+{
+  "schema": "JPFX-RESEARCH-DATA-v0",
+  "status": "NO_BROKER_DATA_LOADED",
+  "live_execution_supported": false,
+  "required_before_real_backtest": [
+    "Exact broker, account plan, symbol and contract metadata",
+    "Broker bid/ask ticks with coverage and gaps audited",
+    "Historical broker clock offset/DST table; current offset is not sufficient",
+    "Normalized UTC closed M15 and H1 bars with provenance and hashes",
+    "Commissions, slippage distribution, swap and rollover rules",
+    "Point-in-time scheduled-news cache for all relevant currencies",
+    "Chronological train, validation and untouched final holdout manifest"
+  ],
+  "strategy_input_bar_fields": ["close_time_utc", "open", "high", "low", "close"],
+  "timestamp_policy": "UTC aware close timestamp; raw recorder files are broker-clock OPEN timestamps. Conversion must use verified historical offsets and timeframe duration. Never rename broker time to UTC.",
+  "strategy": "M15 close breakout of previous 20 bars, H1 close/EMA50/EMA200 trend; SMA-seeded EMA; simple-mean TR14; stop distance 1.5 ATR, gross target 1.5 stop distance",
+  "execution_policy_proposal": "Next available fresh executable quote after signal; no fill at historical signal close; maximum 16 M15 bars holding, close before chosen session/rollover/weekend cutoff after policy validation",
+  "limitations": [
+    "OHLC cannot resolve which of stop or target was reached first in the same bar",
+    "Timer tick snapshots are not a complete historical tick stream",
+    "Native recorder does not simulate fills, positions or PnL",
+    "No trained AI model or production executor is included",
+    "Hypothetical scenario results are not strategy backtest results"
+  ]
+}
